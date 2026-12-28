@@ -1,4 +1,4 @@
-# DynamicDextopTheme
+# DynamicDesktopTheme
 
 Cambia el aspecto de tu escritorio de Windows 11, todo a juego y con tus colores.
 
@@ -19,4 +19,4 @@ La prueba dura 14 días y lleva todas las funciones. Después hace falta una cla
 
 ## Ayuda
 
-dynamicdextoptheme+ayuda@gmail.com
+dynamicdesktoptheme+ayuda@gmail.com
